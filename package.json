@@ -1,0 +1,8 @@
+{
+  "name": "k6-workflow-performance",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:smoke:workflows": "node scripts/run.js tests/workflows/getWorkflowById.smoke.test.js"
+  }
+}
